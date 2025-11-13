@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Record Management System</title>
+  <link rel="stylesheet" href="b.css">
+</head>
+<body>
+  <header>
+    <h1>Student Record Management System</h1>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <form id="studentForm">
+        <h2 id="formTitle">Add New Student</h2>
+        <input type="hidden" id="editId">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label>School ID</label>
+          <input type="text" id="studentId" placeholder="e.g. 2024746" required>
+        </div>  
+        <div class="form-group">
+          <label>Course</label>
+          <input type="text" id="course" placeholder="e.g.  BSN, BSCPE, BSIT, BSCE" required>
+        </div>
+        <div class="form-group">
+          <label>Year Level</label>
+          <select id="yearLevel" required>
+            <option value="">Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="user@.com" required>
+        </div>
+        <div class="button-group">
+          <button type="submit" id="submitBtn">Add Student</button>
+          <button type="button" id="cancelEdit" class="secondary" style="display:none;">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+  
+    <section class="controls">
+      <input type="text" id="searchBar" placeholder="Search by Name or ID">
+
+      <select id="sortSelect">
+        <option value="">Sort By</option>
+        <option value="name">Name </option>
+        <option value="id">Student ID </option>
+      </select>
+    </section>
+
+    <section class="table-section">
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>Full Name</th>
+            <th>Student ID</th>
+            <th>Course</th>
+            <th>Year Level</th>
+            <th>Email</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 EduCloud | Developed for ITPC 115 Final Project</p>
+    <p><strong>Developed by:</strong> ARTIEDA, BALICAO, LEDESMA </p>
+  </footer>
+
+  <script src="balicao.js"></script>
+</body>
+</html>
